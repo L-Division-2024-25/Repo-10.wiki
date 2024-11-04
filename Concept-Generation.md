@@ -812,3 +812,40 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 </html>
 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+  |   | CONCEPT DESIGN |   |   |   |  
+-- | -- | -- | -- | -- | -- | --
+Serial   No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5
+1 | Mounting   type | Tripod mount | Tripod mount | Tripod mount | Clamp mount | C stand mount
+2 | Power   house | Rechargable battery | USB powered | Rechargable battery | Rechargable battery | Mains power
+3 | Connectivity | Wireless | Wired | Wireless | Wireless | Wired
+4 | Control   method | Remote control | Smartphone app | Smartphone app | Joystick | Smartphone app
+5 | Stabilization | Motorized | Gyroscopic | Gyroscopic | Gyroscopic | Motorized
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
+
