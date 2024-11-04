@@ -791,7 +791,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 Morphological Chart |   |   |   |   |  
 -- | -- | -- | -- | -- | --
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Mounting Type | Tripod mount ![](https://images.app.goo.gl/vmTJ7M4oAxo4DsdC9) | Clamp mount | C-Clamp mount | -
+1 | Mounting Type | Tripod mount | Clamp mount | C-Clamp mount | -
 2 | Power Source | Battery-operated | USB-powered | Mains power | Rechargable battery
 3 | Connectivity | Wired | Wireless | Bluetooth | Wifi
 4 | Control Method | Manual adjustment | Remote control | Smartphone app | Joystick
