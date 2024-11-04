@@ -2403,3 +2403,111 @@ Display on screen -   The display screen will show the face of the user and can 
 
 </html>
 
+
+
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+Activity 2.2 : Subsystem List |  
+-- | --
+SL. No. | Subsystem
+1 | Detecting the face
+2 | Adjusting the camera
+3 | Display on screen
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+Activity 3 : Interaction Details |   |  
+-- | -- | --
+Subsystem 1 | Subsystem 2 | Subsystem 3
+Spatial | TRUE | ❌
+Data | ❌ | TRUE
+Material | ❌ | ❌
+Subsystem 2 | Subsystem 1 | Subsystem 3
+Spatial | ❌ | ❌
+Data | TRUE | ❌
+Material | ❌ | ❌
+Subsystem 3 | Subsystem 1 | Subsystem 2
+Spatial | ❌ | ❌
+Data | TRUE | ❌
+Material | ❌ | ❌
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
