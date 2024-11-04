@@ -791,7 +791,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 Morphological Chart |   |   |   |   |  
 -- | -- | -- | -- | -- | --
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Mounting Type | Tripod mount | Clamp mount | C-Clamp mount | -
+1 | Mounting Type | Tripod mount ![](https://images.app.goo.gl/vmTJ7M4oAxo4DsdC9) | Clamp mount | C-Clamp mount | -
 2 | Power Source | Battery-operated | USB-powered | Mains power | Rechargable battery
 3 | Connectivity | Wired | Wireless | Bluetooth | Wifi
 4 | Control Method | Manual adjustment | Remote control | Smartphone app | Joystick
@@ -812,5 +812,3 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 </html>
 
-
-![](https://www.google.com/search?q![](https://www.google.com/search?q=black+abqrt-oo2+tripod+mount&sca_esv=3c482c60c5a06c42&source=hp&biw=1280&bih=665&ei=A_QoZ9yJIfed0-kP4O3hkQY&iflsig=AL9hbdgAAAAAZykCE1-L7yqy4XlKxijz1iZkAy8Tvz3J&ved=0ahUKEwicl-yqisOJAxX3zjQHHeB2OGIQ4dUDCBA&uact=5&oq=black+abqrt-oo2+tripod+mount&gs_lp=EgNpbWciHGJsYWNrIGFicXJ0LW9vMiB0cmlwb2QgbW91bnRIhA1Q4QRY4QRwAXgAkAEAmAFqoAFqqgEDMC4xuAEDyAEA-AEC-AEBigILZ3dzLXdpei1pbWeYAgCgAgCoAgCYAwKSBwCgBy0&sclient=img&udm=2)
