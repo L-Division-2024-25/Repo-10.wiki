@@ -788,7 +788,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <div style='direction:ltr'>
 
 
-Morphological Chart |   |   |   |   |  
+|Morphological Chart |   |   |   |   |  
 -- | -- | -- | -- | -- | --
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 1 | Mounting Type | Tripod mount | Clamp mount | C-Clamp mount | -
@@ -811,6 +811,10 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 </body>
 
 </html>
+
+
+
+
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
