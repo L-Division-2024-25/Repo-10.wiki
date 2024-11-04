@@ -2423,7 +2423,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <div style='direction:ltr'>
 
 
-Activity 2.2 : Subsystem List |  
+ Subsystem List |  
 -- | --
 SL. No. | Subsystem
 1 | Detecting the face
@@ -2492,10 +2492,12 @@ Subsystem 1 | Subsystem 2 | Subsystem 3
 Spatial | TRUE | ❌
 Data | ❌ | TRUE
 Material | ❌ | ❌
+||
 Subsystem 2 | Subsystem 1 | Subsystem 3
 Spatial | ❌ | ❌
 Data | TRUE | ❌
 Material | ❌ | ❌
+||
 Subsystem 3 | Subsystem 1 | Subsystem 2
 Spatial | ❌ | ❌
 Data | TRUE | ❌
