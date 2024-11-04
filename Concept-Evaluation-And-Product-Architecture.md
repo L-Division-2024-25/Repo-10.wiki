@@ -2313,3 +2313,93 @@ Design No. | Objective | Score Allocated | Justification for the Score
 </html>
 
 
+
+
+
+![image](https://github.com/user-attachments/assets/313f8822-e320-4f58-abeb-04c7f71a97ca)
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+Subsystem 1:
+--
+Detecting the face -   The gimbal should detect the face of the user
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+Subsystem 2:
+--
+Adjusting the camera   - According to the user, the camera will adjust it's height and angle and   allign to the users face
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=OneNote.File>
+<meta name=Generator content="Microsoft OneNote 15">
+</head>
+
+<body lang=en-IN style='font-family:Calibri;font-size:11.0pt'>
+<!--StartFragment-->
+
+<div style='direction:ltr'>
+
+
+Subsystem 3:
+--
+Display on screen -   The display screen will show the face of the user and can change the   orientation accordingly
+
+
+
+</div>
+
+<!--EndFragment-->
+</body>
+
+</html>
+
