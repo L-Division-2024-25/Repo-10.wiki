@@ -777,14 +777,15 @@ div.WordSection1
 
 <html>
 <body>
-OBJECTIVES:
+
+**OBJECTIVES:**
  Design a portable monitor gimbal which is easy to handle, attachable and can be mounted on the table. It should be able to connect to other devices via options like wired(cable) and wireless(bluetooth). The display option for the camera footage must be provided on a screen in the gimbal or any other device like a smartphone.  It should be made with a lightweight, waterproof and rustfree material. It should also update itself with the latest softwares.
 
 
 
 
 
-FUNCTIONS: 
+**FUNCTIONS:** 
 Design a monitor gimbal which can detect the face and move accordingly.The camera of the gimbal must be able to zoom in and out also fix the angle of the camera. It should fold into a compact system. The height of the camera should be adjustable based on the needs of the user. It should also have a feature of blurring the background of the user to avoid disturbance. It should also have an option which lets the user to control it using a remote. It will be able focus on only one person at a time and it should have an additional feature which will enable it to lock the orientation of the camera and focus on a single person.
  
 
