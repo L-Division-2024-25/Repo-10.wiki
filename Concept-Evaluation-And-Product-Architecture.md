@@ -741,7 +741,7 @@ div.WordSection1
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-
+**Assigning weights to the objectives:**
 Objectives | Weights
 -- | --
 Safety | 5
