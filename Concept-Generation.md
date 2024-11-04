@@ -833,7 +833,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <div style='direction:ltr'>
 
 
-  |   | CONCEPT DESIGN |   |   |   |  
+CONCEPT DESIGN  |   |  |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
 Serial   No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5
 1 | Mounting   type | Tripod mount | Tripod mount | Tripod mount | Clamp mount | C stand mount
