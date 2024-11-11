@@ -795,7 +795,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 1 | Mounting Type | Tripod mount ![image](https://github.com/user-attachments/assets/0ab061b4-8008-4ed7-98a8-2079553cd835)| Clamp mount | C-Clamp mount | -
 2 | Power Source | Battery-operated | USB-powered | Mains power | Rechargable battery
-3 | Connectivity | Wired | Wireless | Bluetooth | Wifi
+3 | Connectivity | Wired | Wireless | Bluetooth | Wifi ![99](https://github.com/user-attachments/assets/c39b25ed-b923-4ee2-8937-cf9d2bbbf2f0)
+
 4 | Control Method | Manual adjustment | Remote control | Smartphone app | Joystick
 5 | Stabilization | Passive | Active (motorized) | Gyroscopic | Electronic stabilization
 
