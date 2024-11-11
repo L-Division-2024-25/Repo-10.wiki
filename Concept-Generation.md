@@ -793,12 +793,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
 |Morphological Chart |   |   |   |   |  
 -- | -- | -- | -- | -- | --
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Mounting Type | Tripod mount ![image](https://github.com/user-attachments/assets/0ab061b4-8008-4ed7-98a8-2079553cd835)| Clamp mount | C-Clamp mount | -
-2 | Power Source | Battery-operated | USB-powered | Mains power | Rechargable battery
-3 | Connectivity | Wired | Wireless | Bluetooth | Wifi ![99](https://github.com/user-attachments/assets/c39b25ed-b923-4ee2-8937-cf9d2bbbf2f0)
-
-4 | Control Method | Manual adjustment | Remote control | Smartphone app | Joystick
-5 | Stabilization | Passive | Active (motorized) | Gyroscopic | Electronic stabilization
+1 | Mounting Type | Tripod mount![35](https://github.com/user-attachments/assets/9f7be733-ae87-4ea3-b568-083f5cfba378)| Clamp mount![IMG-20241111-WA0030](https://github.com/user-attachments/assets/1578d539-9acc-4d0c-a621-10072bec6621)| C-Clamp mount![IMG-20241111-WA0030](https://github.com/user-attachments/assets/0747aacb-bee1-42ec-9cc9-715d247a3b19) | -
+2 | Power Source | Battery-operated![IMG-20241111-WA0040](https://github.com/user-attachments/assets/294e4fe3-e232-4f28-b106-8f6fa1104680) | USB-powered![IMG-20241111-WA0038](https://github.com/user-attachments/assets/41737742-e0cd-4631-b462-eb1ac5c16322) | Mains power![IMG-20241111-WA0036](https://github.com/user-attachments/assets/358b88b6-dce2-4740-8331-81a3a0056470) | Rechargable battery![IMG-20241111-WA0031](https://github.com/user-attachments/assets/9fb23691-0cc3-4f91-9222-51ede2416888)
+3 | Connectivity | Wired![IMG-20241111-WA0043](https://github.com/user-attachments/assets/651d367c-ae3d-4fe4-8913-7577a5324c27) | Wireless![IMG-20241111-WA0048](https://github.com/user-attachments/assets/c5d4ffd7-b531-4a98-85df-3d5159eaaa8d) | Bluetooth![Screenshot 2024-11-04 16365bluetooth](https://github.com/user-attachments/assets/2f7965ec-8396-4e0a-92de-c4cdb5ce3c5c) | Wifi ![wifi](https://github.com/user-attachments/assets/0c3f7a0c-fad3-4f51-9554-9d498c53ec30)
+4 | Control Method | Manual adjustment![IMG-20241111-WA0035](https://github.com/user-attachments/assets/9baf234d-18a4-4d36-b439-383acc8c95ba) | Remote control![IMG-20241111-WA0044](https://github.com/user-attachments/assets/810f54e7-78a0-4f34-bedb-c58cbecd7722) | Smartphone app![IMG-20241111-WA0042](https://github.com/user-attachments/assets/bb29a5e6-e247-42f6-b98f-b3cbdb3f8fa4)| Joystick![IMG-20241111-WA0047](https://github.com/user-attachments/assets/dd01c8b6-ecde-411a-a133-656967233c18)
+5 | Stabilization | Passive![IMG-20241111-WA0039](https://github.com/user-attachments/assets/545b656f-61fc-4e21-9082-e8e416ebd669) | Active (motorized)![IMG-20241111-WA0032](https://github.com/user-attachments/assets/7f297a0e-eaee-408f-b522-683f46ffdaf3) | Gyroscopic![IMG-20241111-WA0034](https://github.com/user-attachments/assets/b397e678-6625-4ebb-9c35-cdb4a4e7579f) | Electronic stabilization![IMG-20241111-WA0033](https://github.com/user-attachments/assets/67a4caa9-81e7-4378-9512-2ffcea88ed67)
 
 
 
