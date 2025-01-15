@@ -739,15 +739,15 @@ div.WordSection1
 
 1 | Is the   budget of the monitor gimbal 5000? | YES |   |   | TRUE
 -- | -- | -- | -- | -- | --
-2 | Will   the camera have an option to zoom in and out? | YES |   | TRUE |  
-3 | Can the   display option be provided on a screen in gimbal and a smartphone? | YES | TRUE |   |  
+2 | Will   the camera have an option to zoom in and out? | NO |   | TRUE |  
+3 | Can the   display option be provided on a screen in gimbal and a smartphone? | YES| TRUE |   |  
 4 | Should   it be portable? | YES | TRUE |   |  
-5 | Should   it be attachable to other systems? | YES | TRUE |   |  
+5 | Should   it be attachable to other systems? | NO | TRUE |   |  
 6 | Will it   be able to stand on the table? | YES | TRUE |   |  
 7 | What   should be the size ? | 1.5ft x   1.5ft |   |   | TRUE
-8 | Is the   response time 2 seconds ? | YES |   |   | TRUE
-9 | Can it   connect to ther devices via wired connections? | YES | TRUE |   |  
-10 | Can it   connect to other devices via bluetooth? | YES | TRUE |   |  
+8 | Is the   response time 2 seconds ? | NO |   |   | TRUE
+9 | Can it   connect to ther devices via wired connections? | NO | TRUE |   |  
+10 | Can it   connect to other devices via bluetooth? | NO | TRUE |   |  
 11 | Should   it be AI enabled? | NO | TRUE |   |  
 12 | Can it   record video? | NO |   | TRUE |  
 13 | Can it   capture photo? | NO |   | TRUE |  
@@ -756,15 +756,15 @@ div.WordSection1
 16 | Will it   be able to detect the face of people and rotate accordingly? | YES |   | TRUE |  
 17 | Should   the material used to make the gimbal be lightweight, waterproof and rustfree? | YES | TRUE |   |  
 18 | Should   it be easy to handle? | YES | TRUE |   |  
-19 | Will it   fold to become small in size? | YES |   | TRUE |  
+19 | Will it   fold to become small in size? | NO |   | TRUE |  
 20 | How   many people can it focus on at a time? | 1 |   |   | TRUE
 21 | Should   the height of the gimbal adjust by itself automatically as well as manually? | YES |   | TRUE |  
-22 | Can the   mode of camera be changed according to convenience? | YES |   | TRUE |  
-23 | Can the   camera blur the background of the user ? | YES |   | TRUE |  
-24 | Can it   be controlled using a remote from a far distance? | YES |   | TRUE |  
+22 | Can the   mode of camera be changed according to convenience? | NO |   | TRUE |  
+23 | Can the   camera blur the background of the user ? | NO |   | TRUE |  
+24 | Can it   be controlled using a remote from a far distance? | NO |   | TRUE |  
 25 | How   much should the battery life of the gimbal be? | 4 Hours |   |   | TRUE
-26 | Do you   need any software updates or features that will be added in the future? | YES | TRUE |   |  
-27 | Need   any built-in features for accessories (like lights or microphones)? | YES | TRUE |   |  
+26 | Do you   need any software updates or features that will be added in the future? | NO | TRUE |   |  
+27 | Need   any built-in features for accessories (like lights or microphones)? | NO | TRUE |   |  
 28 | How   much clarity should the camera provide? | 1080 p |   |   | TRUE
 29 | Can the   gimbal lock the orientation of the camera focusing on a single person? | YES |   | TRUE |  
 
