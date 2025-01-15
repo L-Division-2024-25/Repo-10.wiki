@@ -779,19 +779,17 @@ div.WordSection1
 <body>
 
 **OBJECTIVES:**
- Design a portable monitor gimbal which is easy to handle, attachable and can be mounted on the table. It should be able to connect to other devices via options like wired(cable) and wireless(bluetooth). The display option for the camera footage must be provided on a screen in the gimbal or any other device like a smartphone.  It should be made with a lightweight, waterproof and rustfree material. It should also update itself with the latest softwares.
-
+ The design focuses on creating a portable, user-friendly monitor gimbal that is waterproof, lightweight, and rust-free. It should be securely mountable on tables or other surfaces. The gimbal will provide a display option on a smartphone, ensuring excellent functionality and performance over time.
 
 
 
 
 **FUNCTIONS:** 
-Design a monitor gimbal which can detect the face and move accordingly.The camera of the gimbal must be able to zoom in and out also fix the angle of the camera. It should fold into a compact system. The height of the camera should be adjustable based on the needs of the user. It should also have a feature of blurring the background of the user to avoid disturbance. It should also have an option which lets the user to control it using a remote. It will be able focus on only one person at a time and it should have an additional feature which will enable it to lock the orientation of the camera and focus on a single person.
- 
+. A monitor gimble which has a option to fix the angle of the camera. The height of the camera should be  adjustable based on the needs of the user. It is able to detect the face of a people and can rotate accordingly to it.  The camera should respond within 2 seconds. It will be able focus on only one person at a time and it should have an additional feature which will enable it to focus on a single person throughout the session
 
 
 **CONSTRAINTS:**
- Design a  monitor gimbal which is 1.5ft x 1.5ft or less or less in size. The response time of the camera should less than or equal to 2 seconds. The battery life of the gimbal sould be atleast 4 hours. The quality of the camera must be 1080 p. All these specifications must be executed within a budget of 5000.
+ Design a  monitor gimbal which is 1.5ft x 1.5ft or less or less in size. The response time of the camera should less than or equal to 2 seconds. The battery life of the gimbal should be atleast for 4 hours. The quality of the camera must be 1080 p. All these specifications must be executed within a budget of 5000 only.
  
 
 
