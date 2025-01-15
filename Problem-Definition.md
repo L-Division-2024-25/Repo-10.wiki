@@ -746,7 +746,7 @@ div.WordSection1
 6 | Will it   be able to stand on the table? | YES | TRUE |   |  
 7 | What   should be the size ? | 1.5ft x   1.5ft |   |   | TRUE
 8 | Is the   response time 2 seconds ? | NO |   |   | TRUE
-9 | Can it   connect to ther devices via wired connections? | NO | TRUE |   |  
+9 | Can it   connect to the devices via wired connections? | NO | TRUE |   |  
 10 | Can it   connect to other devices via bluetooth? | NO | TRUE |   |  
 11 | Should   it be AI enabled? | NO | TRUE |   |  
 12 | Can it   record video? | NO |   | TRUE |  
@@ -794,7 +794,7 @@ div.WordSection1
 
 
 **PROBLEM DEFINITION**:
- Design a portable monitor gimbal which is easy to handle, attachable and can be mounted on the table. It should be able to connect to other devices via options like wired(cable) and wireless(bluetooth). The display option for the camera footage must be provided on a screen in the gimbal or any other device like a smartphone. It should be made with a lightweight, waterproof and rustfree material. It should also update itself with the latest softwares. The camera of the gimbal must be able to zoom in and out, detect the face and move accordingly, fix the angle of the camera. It should also fold into a compact system.The height of the camera should be adjustable based on the needs of the user. It should also have a feature of blurring the background of the user to avoid disturbance. It should also have an option which lets the user to control it using a remote. It should be of size 1.5ft x 1.5ft or less. The response time of the camera should less than or equal to 2. It will be able focus on only one person at a time and it should have an additional feature which will enable it to focus on a single person throughout the session. The battery life of the gimbal sould be atleast 4 hours. The quality of the camera must be 1080 p. All these specifications must be executed within a budget of 5000.
+ Design a portable, user friendly monitor gimbal that is waterproof light and rust free. It can be securely mounted on a table or in other surfaces. The gimbal display option is provided on a smartphone itself. And gimbal is able to connect with the smartphone by giving a excellent functionality and performance over time. A monitor gimble which has a option to fix the angle of the camera. The height of the camera should be  adjustable based on the needs of the user. It is able to detect the face of a people and can rotate accordingly to it.  The camera should respond within 2 seconds. It will be able focus on only one person at a time and it should have an additional feature which will enable it to focus on a single person throughout the session. It should be of size 1.5ft x 1.5ft or less. The battery life of the gimbal should be atleast 4 hours. The quality of the camera must be 1080p.The product is to be within budget of 5000. 
 
 <!--EndFragment-->
 </body>
