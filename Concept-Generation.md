@@ -747,16 +747,15 @@ div.WordSection1
 Team-10 | Functions   from User Perspective | Functions   from Designer perspective
 -- | -- | --
 1 | Face   recognisation | Adjustable   angles
-  |   | Smooth   gyroscopic movement
-  |   | Stabilization   mechanism
-  |   |  
-2 | Easy to   use | Remote   operation
-  |   | Good   battery life
-  |   | Quick   setup
-  |   | Upgradeable   software
-  |   |  
-3 | Compact   and portable | Compatibility
-  |   |  
+  |   | Adjustable angles
+  |   |  Smooth gyroscopic movement
+  |   | Stabilization mechanism
+2 | Easy to   use |
+  |   | Via Phone connectivity 
+  |   | Easy to control the movement functionality
+  
+3 |Mode Setting| Camera able to adjust the background of the user for face recognition
+  |   | Option to switch on the Inbuilt light 
 4 | Good   quality camera | Camera   sensitivity
   |   | High   resolution display
 
@@ -838,7 +837,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 CONCEPT DESIGN  |   |  |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
 Serial   No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5
-1 | Mounting   type | Tripod mount | Tripod mount | Tripod mount | Clamp mount | C stand mount
+1 | Mounting   type | Tripod mount | Tripod mount | Tripod mount | Clamp mount | Acrylic Sheet
 2 | Power   house | Rechargable battery | USB powered | Rechargable battery | Rechargable battery | Mains power
 3 | Connectivity | Wireless | Wired | Wireless | Wireless | Wired
 4 | Control   method | Remote control | Smartphone app | Smartphone app | Joystick | Smartphone app
