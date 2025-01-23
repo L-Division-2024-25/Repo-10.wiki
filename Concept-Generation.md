@@ -749,7 +749,7 @@ Team-10 | Functions   from User Perspective | Functions   from Designer perspect
 1 | Face   recognisation | Adjustable   angles
   |   | Stabilization mechanism
   |   |  Smooth gyroscopic movement
-
+  |   |
 2 | Easy to   use |Via Phone connectivity
   |   |  Easy to control the movement functionality
   
