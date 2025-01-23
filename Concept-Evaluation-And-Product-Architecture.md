@@ -1508,13 +1508,13 @@ div.WordSection1
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
 -- | -- | -- | -- | -- | -- | --
 Safety | 5 | 0 | 0 | reference | 0 | 0
-Ease of use | 9 | 0 | - | reference | - | --
-Portability | 8 | - | 0 | reference | 0 | -
-Use of standard parts | 7 | - | 0 | reference | - | --
+Ease of use | 9 | 0 | - | reference | - | ++
+Portability | 8 | - | 0 | reference | 0 | +
+Use of standard parts | 7 | - | 0 | reference | - | ++
 Cost | 6 | -- | -- | reference | -- | 0
 Score(+) |   | 0 | 0 | 0 | 0 | 0
-Score (-) |   | -27 | -21 | 0 | -28 | -40
-Total |   | -27 | -21 | 0 | -28 | -40
+Score (-) |   | -27 | -21 | 0 | -28 | 40
+Total |   | -27 | -21 | 0 | -28 | 40
 
 
 
@@ -2298,7 +2298,7 @@ Design No. | Objective | Score Allocated | Justification for the Score
 ||Cost | 5 | It will be of more cost because joystick and gyroscope are   used
 |       |      |           |
 5 | Safety | 9 | There is no such part in gimbal which will cause damage to   the user
-||Ease of Use | 7 | C stand mount cannot be attached everywhere and the height   of the camera is adjusted using a motor
+||Ease of Use | 7 | The height   of the camera is adjusted using a motor
 ||Portability | 8 | It is lightweight and it has an ideal size
 ||Use of Standard Parts | 7 | Used motors and C stand mount
 ||Cost | 9 | It will be of less cost because motors are used
