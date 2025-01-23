@@ -747,9 +747,9 @@ div.WordSection1
 Team-10 | Functions   from User Perspective | Functions   from Designer perspective
 -- | -- | --
 1 | Face   recognisation | Adjustable   angles
-  |   | Adjustable angles
+  |   | Stabilization mechanism
   |   |  Smooth gyroscopic movement
-  |   | Stabilization mechanism
+  |   | 
 2 | Easy to   use |
   |   | Via Phone connectivity 
   |   | Easy to control the movement functionality
