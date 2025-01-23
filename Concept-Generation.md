@@ -755,7 +755,7 @@ Team-10 | Functions   from User Perspective | Functions   from Designer perspect
   
 3 |Mode Setting| Camera able to adjust the background of the user for face recognition
   |   | Option to switch on the Inbuilt light 
-
+  |   |
 4 | Good   quality camera | Camera   sensitivity
   |   | High   resolution display
 
