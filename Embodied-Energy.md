@@ -68,9 +68,9 @@
 | **Total mass of aluminium rod** | **0.02178** |
 
 **Formula:**
-\( F = W = m \cdot g \)
+\( F = W = m * g \)
 
-- \( g = 9.8 \ \text{m/s}^2 \)
+- \( g = 9.8 {m/s}^2 \)
 
 
 ### Torque Calculations
